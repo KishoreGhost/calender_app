@@ -1,0 +1,42 @@
+:root {
+  color-scheme: dark;
+  --page-bg: #05070b;
+  --page-text: #f4f7fb;
+  --muted-text: rgba(228, 235, 247, 0.7);
+  --border-soft: rgba(255, 255, 255, 0.08);
+  --panel-soft: rgba(255, 255, 255, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--page-bg);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(109, 166, 255, 0.16), transparent 32%),
+    linear-gradient(180deg, #030408 0%, #070a0f 52%, #04060a 100%);
+  color: var(--page-text);
+  font-family: Bahnschrift, "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(83, 183, 255, 0.3);
+}
